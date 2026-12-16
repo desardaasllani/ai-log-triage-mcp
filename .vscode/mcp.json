@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "ai-log-triage": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["/workspaces/ai-log-triage-mcp/mcp_server.py"]
+    }
+  }
+}
