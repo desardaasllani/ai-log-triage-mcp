@@ -4,6 +4,9 @@
 
 An AI Ops log-triage assistant that combines a **FastAPI** mock service, **SQLite** log persistence, and a custom **Model Context Protocol (MCP)** server so **VS Code Copilot Agent Mode** can query live error logs, detect spikes, and draft incident summaries.
 
+## Demo
+<img width="1512" height="949" alt="AI Log Triage" src="https://github.com/user-attachments/assets/8ca4de5c-c406-4b7a-8e50-11d658fc62a6" />
+
 ## Architecture
 
 FastAPI Service (app/main.py) -> SQLite (logs.db) <- MCP Server (mcp_server.py) <- VS Code Copilot (Agent Mode)
